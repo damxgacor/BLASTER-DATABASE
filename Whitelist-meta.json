@@ -728,5 +728,11 @@
     "addedAt": "2026-11-30T19:09:28.165Z",
     "status": "clear",
     "debt": null
+  },
+  "601161058927": {
+    "addedBy": "Topek",
+    "addedAt": "2026-12-01T03:45:31.772Z",
+    "status": "clear",
+    "debt": null
   }
 }
