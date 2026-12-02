@@ -419,12 +419,6 @@
     "status": "clear",
     "debt": null
   },
-  "601133460977": {
-    "addedBy": "Irfanstore",
-    "addedAt": "2026-09-04T04:54:18.295Z",
-    "status": "clear",
-    "debt": null
-  },
   "601133407753": {
     "addedBy": "ryhandnish",
     "addedAt": "2026-11-02T09:57:53.390Z",
@@ -732,6 +726,12 @@
   "601161058927": {
     "addedBy": "Topek",
     "addedAt": "2026-12-01T03:45:31.772Z",
+    "status": "clear",
+    "debt": null
+  },
+  "601162257821": {
+    "addedBy": "Irfanstore",
+    "addedAt": "2026-09-04T04:54:18.295Z",
     "status": "clear",
     "debt": null
   }
