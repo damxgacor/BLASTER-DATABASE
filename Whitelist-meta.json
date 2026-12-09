@@ -765,12 +765,6 @@
     "status": "clear",
     "debt": null
   },
-  "601167754591": {
-    "addedBy": "ryhandnish",
-    "addedAt": "2026-12-05T15:06:00.444Z",
-    "status": "clear",
-    "debt": null
-  },
   "60137632902": {
     "addedBy": "aanfirhan",
     "addedAt": "2026-12-05T17:22:59.777Z",
@@ -810,6 +804,12 @@
   "60136052630": {
     "addedBy": "dadum",
     "addedAt": "2026-12-08T09:01:48.612Z",
+    "status": "clear",
+    "debt": null
+  },
+  "60136519967": {
+    "addedBy": "ryhandnish",
+    "addedAt": "2026-12-05T15:06:00.444Z",
     "status": "clear",
     "debt": null
   }
