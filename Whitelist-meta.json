@@ -723,12 +723,6 @@
     "status": "clear",
     "debt": null
   },
-  "601139854548": {
-    "addedBy": "Kimi",
-    "addedAt": "2026-12-02T15:10:35.361Z",
-    "status": "clear",
-    "debt": null
-  },
   "60134410836": {
     "addedBy": "ryhandnish",
     "addedAt": "2026-12-04T02:59:13.280Z",
@@ -834,6 +828,12 @@
   "601159357110": {
     "addedBy": null,
     "addedAt": null,
+    "status": "clear",
+    "debt": null
+  },
+  "601168159230": {
+    "addedBy": "Kimi",
+    "addedAt": "2026-12-02T15:10:35.361Z",
     "status": "clear",
     "debt": null
   }
