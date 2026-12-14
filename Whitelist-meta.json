@@ -860,5 +860,18 @@
     "addedAt": "2026-12-13T15:26:34.747Z",
     "status": "clear",
     "debt": null
+  },
+  "601143629990": {
+    "addedBy": "ryhandnish",
+    "addedAt": "2026-12-14T08:39:44.292Z",
+    "status": "hutang",
+    "debt": {
+      "totalAmount": 6,
+      "paidAmount": 0,
+      "remainingAmount": 6,
+      "dueAt": "2026-12-21T08:39:44.292Z",
+      "createdAt": "2026-12-14T08:39:44.292Z",
+      "history": []
+    }
   }
 }
