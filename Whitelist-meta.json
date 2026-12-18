@@ -515,12 +515,6 @@
     "status": "clear",
     "debt": null
   },
-  "601149611298": {
-    "addedBy": null,
-    "addedAt": null,
-    "status": "clear",
-    "debt": null
-  },
   "60166193598": {
     "addedBy": "Irfanstore",
     "addedAt": "2026-11-20T05:33:16.413Z",
@@ -895,6 +889,12 @@
   "60102796121": {
     "addedBy": "Kimi",
     "addedAt": "2026-12-18T06:12:17.126Z",
+    "status": "clear",
+    "debt": null
+  },
+  "601139614763": {
+    "addedBy": null,
+    "addedAt": null,
     "status": "clear",
     "debt": null
   }
