@@ -909,5 +909,11 @@
       "createdAt": "2026-12-25T08:49:06.117Z",
       "history": []
     }
+  },
+  "601162296439": {
+    "addedBy": "IDoy",
+    "addedAt": "2026-12-25T11:56:58.676Z",
+    "status": "clear",
+    "debt": null
   }
 }
