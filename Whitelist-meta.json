@@ -900,14 +900,21 @@
   "601175639349": {
     "addedBy": "DenzResellerMalay",
     "addedAt": "2026-12-25T08:49:06.117Z",
-    "status": "hutang",
+    "status": "clear",
     "debt": {
       "totalAmount": 4,
-      "paidAmount": 0,
-      "remainingAmount": 4,
+      "paidAmount": 4,
+      "remainingAmount": 0,
       "dueAt": "2027-01-01T08:49:06.117Z",
       "createdAt": "2026-12-25T08:49:06.117Z",
-      "history": []
+      "history": [
+        {
+          "type": "full",
+          "amount": 4,
+          "at": "2026-12-27T09:28:41.251Z",
+          "by": "DenzResellerMalay"
+        }
+      ]
     }
   },
   "601162296439": {
